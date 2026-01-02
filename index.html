@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arkyajyoti Banerjee | YCSAS Intern</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="dark">
+<header>
+  <nav>
+    <strong>Arkyajyoti</strong>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#ycsas">YCSAS</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button class="toggle" onclick="toggleTheme()">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="card">
+    <h1>Arkyajyoti Banerjee</h1>
+    <p>Intern at <b>YCSAS</b> • Frontend Learner • Creative Editor</p>
+    <p>I build clean, responsive, and interactive web experiences using HTML, CSS, and JavaScript.</p>
+    <a class="btn" href="#projects">View My Work</a>
+  </div>
+  <div class="card">
+    <h3>Quick Info</h3>
+    <p>📍 India<br/>🎯 Goal: Frontend Developer<br/>💼 Tagline:Designing Smooth, Modern Web Experiences 
+         into Stories</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="card">
+    <h2>About Me</h2>
+    <p> I’m Arkyajyoti Banerjee, a frontend learner and creative editor passionate about building clean, responsive, and interactive websites. I joined the YCSAS Internship to strengthen my skills in HTML, CSS, and JavaScript and gain hands-on experience through real projects. Alongside web development.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="card">
+    <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">React (Basics)</span><span class="chip">Git & GitHub</span><span class="chip">Responsive Design</span>
+  </div>
+</section>
+
+<section id="ycsas">
+  <h2>YCSAS Internship</h2>
+  <div class="card">
+    <p><b>Internship:</b> YCSAS Internship Program</p>
+    <p><b>Learnings:</b> Web fundamentals, project structuring, UI design, JavaScript interactivity.</p>
+    <p><b>Experience:</b> Built a personal portfolio website with animations, dynamic features, and responsive layout.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects & Tasks</h2>
+  <div class="grid">
+    <div class="card project"><h3>Portfolio Website</h3></div>
+    <div class="card project"><h3>To-Do List Application</h3></div>
+    <div class="card project"><h3>Web Design Project</h3></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="card">
+    <form onsubmit="return validateForm()">
+      <input id="email" type="email" placeholder="Your Email" required />
+      <textarea id="msg" rows="4" placeholder="Your Message" required></textarea>
+      <button class="btn" type="submit">Send</button>
+    </form>
+    <p id="formMsg"></p>
+    <p>Email: arkyajyoti@example.com | GitHub | LinkedIn</p>
+  </div>
+</section>
+<div id="loader"></div>
+
+<footer>© 2026 Arkyajyoti Banerjee • YCSAS Internship</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
